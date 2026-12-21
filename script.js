@@ -24,5 +24,6 @@ enquiryForm.addEventListener("submit", function(event) {
     const whatsappNumber = "918608444396"; // உங்கள் WhatsApp எண்
     const url = "https://wa.me" + whatsappNumber + "?text=" + messageText;
 
+
     window.open(url, "_blank");
     enquiryForm.reset(); 
