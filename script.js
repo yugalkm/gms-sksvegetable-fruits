@@ -10,9 +10,22 @@ enquiryForm.addEventListener("submit", function(event) {
         return;
     }
 
-   
     const inputs = enquiryForm.querySelectorAll("input, select, textarea");
-    let messageText = "*New Enquiry - GMS & SKS*%0A%0A";
+    let messageText = "*New Enquiry - GMS & SKS*\n\n";
+
+    inputs.forEach(function(field) {
+        if (field.value.trim() !== "" && field.type !== "submit") {
+            let label = field.name || field.placeholder || field.id || "Detail";
+            messageText += "*" + label + ":* " + field.value.trim() + "\n";
+        }
+    });
+
+    const whatsappNumber = "918608444396";
+    const url = "https://whatsapp.com" + whatsappNumber + "&text=" + encodeURIComponent(messageText);
+
+    enquiryForm.reset();
+    window.location.href = url;
+});
 
     inputs.forEach(function(field) {
         if (field.value.trim() !== "" && field.type !== "submit") {
