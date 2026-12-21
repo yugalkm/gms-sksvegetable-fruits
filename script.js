@@ -21,22 +21,10 @@ enquiryForm.addEventListener("submit", function(event) {
     });
 
     const whatsappNumber = "918608444396";
-    const url = "https://whatsapp.com" + whatsappNumber + "&text=" + encodeURIComponent(messageText);
+    const baseUrl = "https://whatsapp.com" + "/send?phone=";
+    const url = baseUrl + whatsappNumber + "&text=" + encodeURIComponent(messageText);
 
     enquiryForm.reset();
     window.location.href = url;
 });
 
-    inputs.forEach(function(field) {
-        if (field.value.trim() !== "" && field.type !== "submit") {
-            let label = field.name || field.placeholder || field.id || "Detail";
-            messageText += "*" + label + ":* " + encodeURIComponent(field.value.trim()) + "%0A";
-        }
-    });
-
-    const whatsappNumber = "918608444396"; // உங்கள் WhatsApp எண்
-    const url = "https://wa.me" + whatsappNumber + "?text=" + messageText;
-
-
-    window.open(url, "_blank");
-    enquiryForm.reset(); 
