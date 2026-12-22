@@ -1,15 +1,4 @@
 
-
-// Mobile Menu Toggle
-const menuBtn = document.getElementById("menuBtn");
-const navLinks = document.getElementById("navLinks");
-
-if (menuBtn && navLinks) {
-    menuBtn.addEventListener("click", () => {
-        navLinks.classList.toggle("active");
-    });
-}
-
 // WhatsApp Enquiry Form
 const enquiryForm = document.getElementById("enquiryForm");
 
@@ -30,11 +19,13 @@ if (enquiryForm) {
                      `*Quantity:* ${quantity}\n` +
                      `*Message:* ${message}`;
 
-        const whatsappNumber = "91" + "8608444396";
-        const whatsappUrl = "https://whatsapp.com" + whatsappNumber + "&text=" + encodeURIComponent(text);
+        const whatsappNumber = "918608444396";
 
+        const whatsappUrl = "https://wa.me/" + whatsappNumber +
+                            "?text=" + encodeURIComponent(text);
 
         window.open(whatsappUrl, "_blank");
+
         enquiryForm.reset();
     });
 }
