@@ -31,7 +31,8 @@ if (enquiryForm) {
                      `*Message:* ${message}`;
 
         const whatsappNumber = "91" + "8608444396";
-        const whatsappUrl = "https://wa.me" + whatsappNumber + "?text=" + encodeURIComponent(text);
+        const whatsappUrl = "https://whatsapp.com" + whatsappNumber + "&text=" + encodeURIComponent(text);
+
 
         window.open(whatsappUrl, "_blank");
         enquiryForm.reset();
