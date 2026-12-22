@@ -289,4 +289,32 @@
         padding: 10px 12px;
         font-size: 12px;
     }
+/* Floating WhatsApp Icon */
+
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+
+.whatsapp-float img {
+    width: 55px;
+    height: 55px;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+
 }
