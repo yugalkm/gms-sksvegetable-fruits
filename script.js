@@ -1,6 +1,6 @@
 
 
-// Mobile Menu Toggle (உங்கள் மொபைல் மெனு வேலை செய்வதற்காக)
+// Mobile Menu Toggle
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
 
@@ -10,7 +10,7 @@ if (menuBtn && navLinks) {
     });
 }
 
-// WhatsApp Enquiry Form (சரியான wa.me லிங்க் உடன்)
+// WhatsApp Enquiry Form
 const enquiryForm = document.getElementById("enquiryForm");
 
 if (enquiryForm) {
@@ -23,8 +23,6 @@ if (enquiryForm) {
         const quantity = document.getElementById("quantity").value.trim() || "Not specified";
         const message = document.getElementById("message").value.trim() || "No additional message";
 
-        const whatsappNumber = "918608444396";
-
         const text = `*New Enquiry - GMS & SKS*\n\n` +
                      `*Name:* ${name}\n` +
                      `*Phone:* ${phone}\n` +
@@ -32,11 +30,10 @@ if (enquiryForm) {
                      `*Quantity:* ${quantity}\n` +
                      `*Message:* ${message}`;
 
-        const whatsappUrl = `https://wa.me{whatsappNumber}?text=${encodeURIComponent(text)}`;
+        const whatsappNumber = "91" + "8608444396";
+        const whatsappUrl = "https://wa.me" + whatsappNumber + "?text=" + encodeURIComponent(text);
 
         window.open(whatsappUrl, "_blank");
         enquiryForm.reset();
     });
 }
-
-
