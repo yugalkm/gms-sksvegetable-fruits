@@ -21,11 +21,12 @@ if (enquiryForm) {
 
         const whatsappNumber = "918608444396";
 
+        const whatsappNumber = "918608444396";
+
         const whatsappUrl = "https://wa.me/" + whatsappNumber +
-                            "?text=" + encodeURIComponent(text);
+                    "?text=" + encodeURIComponent(text);
 
         window.open(whatsappUrl, "_blank");
-
         enquiryForm.reset();
     });
 }
